@@ -5,7 +5,7 @@
 
 const CONFIG = {
   /* --- Contacto --- */
-  whatsapp: '573143135665',                       // sin +, sin espacios
+  whatsapp: '573043067926',                       // sin +, sin espacios
   email: 'rocketeamproducciones@gmail.com',
   instagram: 'rocketeamproducciones',
 
