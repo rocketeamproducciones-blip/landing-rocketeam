@@ -7,7 +7,7 @@ const CONFIG = {
   /* --- Contacto --- */
   whatsapp: '573043067926',                       // sin +, sin espacios
   email: 'rocketeamproducciones@gmail.com',
-  instagram: 'rocketeamproducciones',
+  instagram: 'rocketeam_producciones',
 
   /* --- Calendly ---------------------------------------------------------
      Pega aquí el enlace de tu evento, por ejemplo:
